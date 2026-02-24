@@ -1,0 +1,26 @@
+# Power BI temporary files
+*.pbix.autosave
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python (if any preprocessing scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Excel temporary files
+~$*.xlsx
+
+# Logs
+*.log
+
+# Data files (optional – if large)
+data/raw/*
